@@ -1,3 +1,14 @@
+## 20 Dec 2026 07:09 UTC
+
+success : false
+
+### Versions
+
+Terraform v1.14.3
+on linux_amd64
++ provider registry.terraform.io/aliyun/alicloud v2.7.0
++ provider registry.terraform.io/hashicorp/alicloud v2.4.0
+
 ## 13 Dec 2026 15:27 UTC
 
 success : false
@@ -96,14 +107,3 @@ Terraform v1.14.3
 on linux_amd64
 + provider registry.terraform.io/aliyun/alicloud v2.0.0
 + provider registry.terraform.io/hashicorp/alicloud v2.0.0
-
-## 11 Oct 2026 05:36 UTC
-
-success : false
-
-### Versions
-
-Terraform v1.14.3
-on linux_amd64
-+ provider registry.terraform.io/aliyun/alicloud v1.294.0
-+ provider registry.terraform.io/hashicorp/alicloud v1.294.0
